@@ -1,0 +1,17 @@
+# Hasil render dan berkas sementara
+*.mp4
+*.m4a
+*.wav
+*.mp3
+*.png
+.tilawah-work/
+contoh-tilawah.mp4
+examples/dummy-*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Aset pengguna (audio qari, footage) tidak ikut repo
+assets/
